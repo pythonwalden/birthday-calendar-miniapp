@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.cloudbase.net/cli/cloudbaserc.schema.json",
+  "envId": "your-env-id",
+  "functionRoot": "./cloud/functions",
+  "functions": [
+    {
+      "name": "api",
+      "type": "Event",
+      "handler": "index.main",
+      "timeout": 10,
+      "runtime": "Nodejs20.19",
+      "memorySize": 256,
+      "installDependency": true
+    }
+  ]
+}

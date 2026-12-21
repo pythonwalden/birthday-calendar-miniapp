@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.swc/
+.superpowers/
+.DS_Store
+*.log
+project.private.config.json
+cloudbaserc.json
+cloud/functions/api/node_modules/

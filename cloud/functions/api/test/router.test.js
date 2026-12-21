@@ -1,0 +1,15 @@
+const { resolveHandler } = require('../router')
+
+test('只解析 handlers 自身声明的操作', () => {
+  expect(typeof resolveHandler('init')).toBe('function')
+  expect(resolveHandler('bindPhone')).toBeNull()
+  expect(typeof resolveHandler('updateFriendRemark')).toBe('function')
+  expect(typeof resolveHandler('createFriendRequest')).toBe('function')
+  expect(typeof resolveHandler('getFriendInviteProfile')).toBe('function')
+  expect(typeof resolveHandler('getFriendRequests')).toBe('function')
+  expect(typeof resolveHandler('respondFriendRequest')).toBe('function')
+  expect(resolveHandler('toString')).toBeNull()
+  expect(resolveHandler('constructor')).toBeNull()
+  expect(resolveHandler('__proto__')).toBeNull()
+  expect(resolveHandler(null)).toBeNull()
+})
