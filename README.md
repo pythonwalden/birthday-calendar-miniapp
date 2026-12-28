@@ -1,11 +1,9 @@
 <div align="center">
-<img src="assets/banner.png" width="100%" alt="生日邮局横幅：钴蓝色底上写着「生日邮局」，右侧是一页写着 12 月的生日月历与一张生日邮票">
+<img src="docs/project-cover.png" width="100%" alt="生日邮局 · Birthday Post">
 
-# 生日邮局 · Birthday Post
+**微信生日月历，支持好友间双向授权和农历闰月换算。**
 
-**支持公历、农历和闰月生日的微信小程序。**
-
-好友接受申请后，双方可以在月历中查看彼此的生日。云函数根据已确认的好友关系限定查询范围。遇到没有对应闰月的年份，用户可以选择按同名月份过生日，或跳过这一年。
+好友申请通过后，双方才能查看彼此的生日。云函数按好友关系限定查询范围。某年没有对应闰月时，可以选择按同名月份过生日，或跳过该年。
 
 [![Taro](https://img.shields.io/badge/Taro-4-2257d5?style=flat-square)](https://docs.taro.zone/)
 [![React](https://img.shields.io/badge/React-18-2257d5?style=flat-square&logo=react&logoColor=white)](https://react.dev/)
